@@ -42,4 +42,4 @@ This project deploys a complete Incident Response (IR) infrastructure on AWS usi
 This project taught me how to build a real incident response infrastructure on AWS. I learned how to preserve digital evidence, set up detection for the most common attack scenarios, and create a read only investigation role — directly applicable to SOC analyst and IR engineer roles.
 
 ## Author
-Michael Olu-Ajayi — Aspiring Cloud Security Engineer
+[Michael Olu-Ajayi](https://www.linkedin.com/in/michael-oluajayi/) | Cloud Security | CompTIA Security+
